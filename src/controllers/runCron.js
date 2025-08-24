@@ -1,3 +1,11 @@
+const { TechCrunch } = require("./scrap/techcrunch");
+const { Wired } = require("./scrap/wired");
+const { TheVerge } = require("./scrap/theverge");
+const { VentureBeat } = require("./scrap/venturebeat");
+const { ArsTechnica } = require("./scrap/arstechnica");
+const { Cnet } = require("./scrap/cnet");
+const { Engadget } = require("./scrap/engadget");
+
 const runCron = async (req, res) => {
   console.log("================== CRON EVERY HOUR ==================");
 
